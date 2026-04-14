@@ -1,0 +1,12 @@
+{
+  "name": "commit-review",
+  "version": "1.0.0",
+  "description": "Meta-level commit governance compliance reviewer for Meta_Skye",
+  "type": "module",
+  "bin": {
+    "commit-review": "./bin/commit-review.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
